@@ -1,1 +1,184 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Uma experiência especial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/animations.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+</head>
+
+<body>
+
+<main id="birthday-experience">
+
+    <!-- ABERTURA -->
+    <section class="screen active" id="opening">
+
+        <span class="eyebrow">Uma surpresa foi preparada para você</span>
+
+        <h1>Hoje é o seu dia!</h1>
+
+        <p>Tem algo especial esperando por você...</p>
+
+        <button class="primary-button" id="start-button">
+            Abrir minha surpresa ✨
+        </button>
+
+    </section>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="screen" id="introduction">
+
+        <span class="section-label">Um dia especial</span>
+
+        <h2>Hoje o mundo celebra <span>você.</span></h2>
+
+        <p class="screen-description" data-introduction>
+            Hoje é dia de celebrar sua existência, suas conquistas,
+            sua história e todas as coisas bonitas que ainda estão por vir.
+        </p>
+
+        <button class="primary-button" data-next="memories">
+            Continuar →
+        </button>
+
+    </section>
+
+    <!-- MEMÓRIAS -->
+    <section class="screen" id="memories">
+
+        <span class="section-label">Nossa retrospectiva</span>
+
+        <h2>Pequenos momentos, grandes memórias.</h2>
+
+        <p class="screen-description">
+            Cada fotografia guarda um pedacinho de uma história especial.
+        </p>
+
+        <div class="photo-gallery">
+
+            <div class="photo-card">
+                <img src="assets/images/photo1.jpg" alt="Primeira memória">
+                <p>Um momento inesquecível</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/images/photo2.jpg" alt="Segunda memória">
+                <p>Uma lembrança especial</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/images/photo3.jpg" alt="Terceira memória">
+                <p>Mais um capítulo bonito</p>
+            </div>
+
+        </div>
+
+        <button class="primary-button" data-next="reasons">
+            Tem mais por aqui →
+        </button>
+
+    </section>
+
+    <!-- MOTIVOS PARA CELEBRAR -->
+    <section class="screen" id="reasons">
+
+        <span class="section-label">Uma homenagem para você</span>
+
+        <h2>Motivos para celebrar sua vida.</h2>
+
+        <div class="reason-grid">
+
+            <article class="reason-card">
+                <span>✦</span>
+                <h3>Seu jeito único</h3>
+                <p>Porque não existe ninguém exatamente como você.</p>
+            </article>
+
+            <article class="reason-card">
+                <span>♡</span>
+                <h3>Sua essência</h3>
+                <p>Por todas as pequenas coisas que fazem você ser especial.</p>
+            </article>
+
+            <article class="reason-card">
+                <span>✧</span>
+                <h3>Seu futuro</h3>
+                <p>Por tudo de maravilhoso que ainda espera por você.</p>
+            </article>
+
+        </div>
+
+        <button class="primary-button" data-next="soundtrack">
+            Próxima surpresa →
+        </button>
+
+    </section>
+
+    <!-- MÚSICA -->
+    <section class="screen" id="soundtrack">
+
+        <span class="section-label">Uma trilha sonora especial</span>
+
+        <h2>Essa música também faz parte da sua história.</h2>
+
+        <p class="screen-description">
+            Dê o play e aproveite esse momento.
+        </p>
+
+        <div class="music-player">
+
+            <audio id="birthday-music" controls>
+                <source src="assets/audio/music.mp3" type="audio/mpeg">
+                Seu navegador não suporta áudio.
+            </audio>
+
+            <button class="primary-button" id="music-button">
+                Tocar música ♫
+            </button>
+
+        </div>
+
+        <button class="primary-button" data-next="final-surprise">
+            Tenho mais uma surpresa →
+        </button>
+
+    </section>
+
+    <!-- SURPRESA FINAL -->
+    <section class="screen" id="final-surprise">
+
+        <span class="section-label">Com carinho, para você</span>
+
+        <h2>Feliz aniversário! ♡</h2>
+
+        <p data-final-message>
+            Que seu novo ciclo seja repleto de amor, descobertas,
+            conquistas e momentos que façam seu coração sorrir.
+            Você merece tudo de mais bonito!
+        </p>
+
+        <button class="primary-button" id="restart-button">
+            Reviver essa experiência ↻
+        </button>
+
+    </section>
+
+</main>
+
+<script src="JS/config.js" defer></script>
+<script src="JS/music.js" defer></script>
+<script src="JS/script.js" defer></script>
+
+</body>
+</html>
