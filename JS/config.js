@@ -10,7 +10,7 @@ const birthdayConfig = {
 
     mensagemFinal: "Que seu novo ciclo seja repleto de amor, descobertas, conquistas e momentos que façam seu coração sorrir. Você merece tudo de mais bonito!",
 
-    musica: "assets/audio/music.mp3",
+    musica: "assets/audio/young-and-beautiful.mp3",
 
     fotos: [
         "assets/images/photo1.jpg",
